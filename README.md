@@ -35,4 +35,4 @@ Replace `calculator.dart` with any file from the table above.
 
 ## Author
 
-Computer Science student learning Dart and programming fundamentals.
+Walid mohamed _ Computer Science student learning Dart and programming fundamentals.
