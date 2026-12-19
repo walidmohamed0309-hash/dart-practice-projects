@@ -28,6 +28,20 @@ dart run calculator.dart
 
 Replace `calculator.dart` with any file from the table above.
 
+## Example
+
+Running `calculator.dart`:
+
+```
+Enter your first number:
+12
+Enter operator (+, -, *, /):
+*
+Enter your second number:
+3
+36.0
+```
+
 ## Notes
 
 - All programs use `stdin` for input, so run them in a terminal.
@@ -35,4 +49,4 @@ Replace `calculator.dart` with any file from the table above.
 
 ## Author
 
-Walid mohamed _ Computer Science student learning Dart and programming fundamentals.
+**Walid Mohamed**, Computer Science student. [GitHub profile](https://github.com/walidmohamed0309-hash)
